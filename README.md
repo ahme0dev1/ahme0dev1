@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d21288e8-2787-41de-a74c-63d380a1844e" alt="Ahmed Muhammed — Frontend developer building learning platforms" width="100%">
+  <img src="https://github.com/user-attachments/assets/d21288e8-2787-41de-a74c-63d380a1844e" alt="Ahmed Mohamed — Frontend developer building learning platforms" width="100%">
 </p>
 
-<h1 align="center">Ahmed Muhammed</h1>
+<h1 align="center">Ahmed Mohamed</h1>
 
 <p align="center">
   Frontend developer building learning platforms. Based in Alexandria, Egypt.<br>
