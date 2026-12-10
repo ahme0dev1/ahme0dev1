@@ -1,25 +1,44 @@
-# Ahmed Mohamed
+<h1 align="center">Ahmed Mohamed</h1>
 
-Secondary student in Alexandria, Egypt. I build web products end to end - from the interface to deployment - and I am learning data analysis.
+<p align="center">
+  I build web products end to end, from the interface to deployment.<br>
+  Secondary student in Alexandria, Egypt.
+</p>
 
-## What I've built
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
-**[course-platform](https://github.com/ahme0dev1/course-platform)** - an online course platform where teachers publish courses and students take them. Visitors browse a public catalog and course details without signing up; subscribers get the lessons, a private questions forum, their invoices and account settings. An admin panel manages courses, lessons and subscriptions. Built with Firebase Auth and Firestore, deployed on Cloudflare Workers.
+## Projects
 
-Live demo: https://ahme0dev1.github.io/course-platform/
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/ahme0dev1/course-platform">course-platform</a></h3>
+      An online course platform where teachers publish courses and students take them. Public catalog, subscriber-only lessons, accounts and invoices, on Firebase Auth and Firestore, deployed to Cloudflare Workers.<br><br>
+      <a href="https://ahme0dev1.github.io/course-platform/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3><a href="https://nutqy.pages.dev">Nutqy</a></h3>
+      A free English practice site for Arabic speakers: 180 units from A1 to C2, shadowing sentence by sentence, vocabulary with Arabic meanings, a quiz for every unit, and a speaking partner powered by an AI model.<br><br>
+      <a href="https://nutqy.pages.dev">nutqy.pages.dev</a>
+    </td>
+  </tr>
+</table>
 
-**[Nutqy](https://nutqy.pages.dev)** - a free English practice site for Arabic speakers. 180 units from A1 to C2: listen and shadow sentence by sentence, vocabulary with Arabic meanings, a quiz for each unit, and progress streaks. No sign-up and no payment.
-
-**[Elmedad](https://github.com/ahme0dev1/Elmedad)** - المِداد, an Arabic articles platform.
+Also building [Elmedad](https://github.com/ahme0dev1/Elmedad), an Arabic articles platform.
 
 ## Currently learning
 
-Data analysis in Excel. Coursera guided projects: Getting Started with Microsoft Excel (May 2025) and Creating a Budget with Microsoft Excel (July 2025).
-
-## Tools I work with
-
-HTML, CSS, JavaScript, Firebase (Auth + Firestore), Cloudflare Workers and Pages, Git.
+Data analysis in Excel, through Coursera guided projects on Excel and budgeting.
 
 ## Elsewhere
 
-LinkedIn - [linkedin.com/in/ahmed-muhammed-ba11ba28b](https://linkedin.com/in/ahmed-muhammed-ba11ba28b)
+[LinkedIn](https://linkedin.com/in/ahmed-muhammed-ba11ba28b)
