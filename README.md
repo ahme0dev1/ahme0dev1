@@ -1,8 +1,12 @@
-<h1 align="center">Ahmed Mohamed</h1>
+<p align="center">
+  <img src="banner.png" alt="Ahmed Muhammed — Frontend developer building learning platforms" width="100%">
+</p>
+
+<h1 align="center">Ahmed Muhammed</h1>
 
 <p align="center">
-  I build web products end to end, from the interface to deployment.<br>
-  Secondary student in Alexandria, Egypt.
+  Frontend developer building learning platforms. Based in Alexandria, Egypt.<br>
+  <a href="https://nutqy.pages.dev">Nutqy</a> · <a href="https://jamr.wwoi.workers.dev">Jamr</a> · <a href="https://github.com/ahme0dev1">github.com/ahme0dev1</a>
 </p>
 
 <p align="center">
