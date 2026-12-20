@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3ab32644-eb68-4883-9ac6-eafa9a51fbcd" alt="Ahmed Mohamed — Frontend developer building learning platforms" width="100%">
+  <img src="https://raw.githubusercontent.com/ahme0dev1/ahme0dev1/main/nasl-banner.png" alt="Al-Nasl — developer" width="100%">
 </p>
 
-<h1 align="center">Ahmed Mohamed</h1>
+<h1 align="center">Al-Nasl</h1>
 
 <p align="center">
   Frontend developer building learning platforms. Based in Alexandria, Egypt.<br>
